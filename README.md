@@ -42,8 +42,8 @@ Installation & Usage
     Clone or save the master script into your working directory:
     Bash
 
-    git clone https://github.com/your-username/SpyPlex.git
-    cd SpyPlex
+    git clone repo
+    
 
     Run the master control script with root privileges:
     Bash
