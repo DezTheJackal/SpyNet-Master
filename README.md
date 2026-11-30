@@ -58,8 +58,3 @@ Installation & Usage
 
         Enter 3 to exit.
 
-[*] FULL_SPECTRUM_OPS [v3.7.0-dynamic] -- CHOOSE YOUR TACTICAL MODULE
-  [1] Run SpyDetect      -> Host Forensics, Memory Anomalies, & OSI Audit
-  [2] Run WarDriveNet    -> Wireless War Driving, 802.11 Sniffing, & RF Counter-Surveillance
-  [3] Exit
---------------------------------------------------------------------------------------
